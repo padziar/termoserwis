@@ -39,6 +39,16 @@ TermoSerwis installs and services heat pumps and air conditioning. The applicati
 Technical documentation lives in the [`docs/`](docs/) folder.
 Start with the [contribution guidelines](docs/CONTRIBUTING.md).
 
+What the system should do and how it is designed:
+
+- [Functional requirements](docs/requirements/functional.md) and
+  [non-functional requirements](docs/requirements/non-functional.md)
+- [User stories and backlog](docs/requirements/user-stories.md)
+  (the work items live in the GitHub Issues of this repository)
+- [Business processes](docs/processes.md): ticket handling and leave
+- [Permission matrix](docs/permission-matrix.md): who may do what
+- [Screen wireframes](docs/wireframes.md): sketches for every role
+
 ## License
 
 This project is available under the [MIT](LICENSE) license.
