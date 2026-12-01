@@ -27,3 +27,6 @@ Thumbs.db
 .pytest_cache/
 .coverage
 htmlcov/
+
+# Claude Code: personal settings stay on the local machine
+.claude/settings.local.json
