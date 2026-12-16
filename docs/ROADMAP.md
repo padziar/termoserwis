@@ -66,7 +66,7 @@ Classification levels (agreed in the stage 3 introduction):
 
 | Task | Branch | Result | Status |
 |---|---|---|---|
-| 3.1 Data classification | `docs/data-classification` | level and required controls for each of the 16 data types in the permission matrix | ⬜ |
+| 3.1 Data classification | `docs/data-classification` | level and required controls for each of the 16 data types in the permission matrix | ✅ |
 | 3.2 Data flow diagram | `docs/threat-model-dfd` | DFD with trust boundaries (Mermaid) | ⬜ |
 | 3.3 STRIDE | `docs/threat-model-stride` | threat register with risk scores and controls | ⬜ |
 | 3.4 Insider scenarios | `docs/insider-threat-scenarios` | 3 to 4 insider scenarios and defenses | ⬜ |
@@ -144,6 +144,11 @@ Terraform, a bonus Kubernetes stage (kind/minikube, Helm).
 Newest entry at the top. Update it in the last commit of every task:
 date, task, branch, status, next step.
 
+- 2026-12-16 · Task 3.1 Data classification · `docs/data-classification`
+  · done, waiting for the owner's PR and merge.
+  `docs/security/data-classification.md` (16 data types + 4 extra
+  assets, C/I/A rating, usage rules), ADR-012, README link.
+  **Next:** task 3.2 Data flow diagram (`docs/threat-model-dfd`).
 - 2026-12-16 · Setup · `CLAUDE.md`, `docs/ROADMAP.md`, `docs/adr/`,
   `.claude/settings.json` added so Claude Code can continue on its own.
   **Next:** task 3.1 Data classification (`docs/data-classification`).
