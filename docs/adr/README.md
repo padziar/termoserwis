@@ -15,3 +15,4 @@ Each significant decision is recorded here. Template: see [template.md](template
 | [ADR-009](ADR-009-rbac-deny-by-default.md) | Permission model | Accepted (proposed by Claude, to be reviewed by the owner) |
 | [ADR-010](ADR-010-diagrams-as-text.md) | Diagrams and wireframes as text in the repository | Accepted (proposed by Claude, to be reviewed by the owner) |
 | [ADR-011](ADR-011-backlog-in-github-issues.md) | Backlog in GitHub Issues | Accepted with an open point (proposed by Claude, to be reviewed by the owner) |
+| [ADR-012](ADR-012-data-classification-per-data-type.md) | Data classification per data type | Accepted (proposed by Claude, to be reviewed by the owner) |
