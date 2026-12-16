@@ -49,6 +49,11 @@ What the system should do and how it is designed:
 - [Permission matrix](docs/permission-matrix.md): who may do what
 - [Screen wireframes](docs/wireframes.md): sketches for every role
 
+How the data is protected (threat model):
+
+- [Data classification](docs/security/data-classification.md): how
+  sensitive each kind of data is and what protects it
+
 ## License
 
 This project is available under the [MIT](LICENSE) license.
